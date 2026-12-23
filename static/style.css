@@ -1,0 +1,100 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 40px 16px;
+}
+
+.card {
+  max-width: 520px;
+  margin: auto;
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+  margin-top: 0;
+  color: #222;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  color: #555;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+}
+
+.available {
+  color: green;
+  font-weight: bold;
+}
+
+.issued {
+  color: #d97706;
+  font-weight: bold;
+}
+
+.action-btn {
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: #e5e7eb;
+  color: #111;
+  font-size: 14px;
+}
+
+.error {
+  color: #dc2626;
+}
+
+.logout {
+  color: #dc2626;
+  text-decoration: none;
+}
+
+.hint {
+  color: #666;
+  font-size: 13px;
+  margin-top: 12px;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Library Book Tracker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="card">
+    <div class="top-bar">
+      <span>Welcome, {{ user }}</span>
+      <a class="logout" href="/logout">Logout</a>
+    </div>
+
+    <h1>Library Book Tracker</h1>
+
+    <form method="post">
+      <input name="title" placeholder="Book title" required>
+      <input name="author" placeholder="Author" required>
+      <button type="submit">Add Book</button>
+    </form>
+
+    <h2>Books</h2>
+    <ul>
+      {% for book in books %}
+        <li>
+          <span>
+            <b>{{ book.title }}</b> by {{ book.author }}
+            {% if book.issued %}
+              <span class="issued">(Issued)</span>
+            {% else %}
+              <span class="available">(Available)</span>
+            {% endif %}
+          </span>
+          <a class="action-btn" href="/toggle/{{ loop.index0 }}">
+            {% if book.issued %}Return{% else %}Issue{% endif %}
+          </a>
+        </li>
+      {% else %}
+        <li>No books yet.</li>
+      {% endfor %}
+    </ul>
+  </div>
+</body>
+</html>
